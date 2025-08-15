@@ -1,0 +1,998 @@
+/*In CSS, "display: flex" is a property that enables the "Flexbox" layout mode, allowing you to easily arrange and align elements within a container,*/
+
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap");
+
+* {
+  margin: 0;
+}
+
+.body {
+  background-color: #f7f5f7;
+  color: #1e1e1e;
+  margin-top: 90px;
+}
+
+.header {
+  /* background-color: #ff6c2e; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Centers items vertically */
+  padding: 5px 15px;
+  /* Adds spacing */
+  position: fixed;
+  /* Fixes the header at the top */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  /* Full viewport width */
+  max-width: 100%;
+  /* Prevents overflow */
+  z-index: 1000;
+  /* Ensures it stays on top */
+  background-color: #ffffff;
+
+  /* box-shadow: 0 0 15px 5px rgba(255, 0, 0, 0.8); Red shadow effect */
+  box-sizing: border-box;
+  /* border-color: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(94, 126, 234, 1) 0%,
+    rgba(147, 68, 210, 1) 100%
+  ); */
+  border: 0.5px solid rgba(0, 0, 0, 0.704);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  /* Ensures vertical alignment */
+}
+
+.logo {
+  width: 200px;
+  aspect-ratio: 1.2/0.5;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  /* Increase size slightly on hover */
+  z-index: 1;
+
+  cursor: pointer;
+  /* Bring card to the front if overlapping */
+}
+
+.nav-items {
+  flex-grow: 1;
+  /* Ensures the nav items push to the right */
+  display: flex;
+  justify-content: flex-end;
+  margin-left: auto;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  /* Pushes search & nav items to the right */
+}
+
+.search {
+  color: rgb(209, 10, 0);
+  padding: 10px;
+  margin: 10px;
+  font-size: 15px;
+  padding: 10px 20px;
+  /* Increased padding for better spacing */
+
+  margin-right: 20px;
+}
+
+.nav-items > ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  /* Ensures no extra padding */
+  margin: 0;
+  /* Ensures no extra margin */
+  padding-right: 30px;
+}
+
+.nav-button,
+.btn2 {
+  background: linear-gradient(
+    90deg,
+    rgba(65, 80, 109, 1) 0%,
+    rgba(90, 125, 237, 1) 100%,
+    rgba(152, 119, 227, 1) 100%
+  );
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  /* color: rgb(209, 10, 0); */
+  /* background: rgb(2, 0, 36);
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(47, 90, 238, 1) 0%,
+    rgba(142, 0, 255, 1) 88%
+  );
+ */
+  font-weight: bold;
+  padding: 10px;
+  margin: 10px;
+  font-size: 15px;
+  padding: 10px 0px;
+  /* Increased padding for better spacing */
+  width: 85px;
+  height: 40px;
+  text-align: center;
+  margin: 0 10px;
+  /* Adjusted margin to prevent excessive gaps */
+  cursor: pointer;
+  border-radius: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  /* background: transparent; */
+  border: 2px solid transparent;
+}
+.status {
+  color: #41429a;
+  text-shadow: #41429a;
+  font-weight: bold;
+  padding: 10px;
+  margin: 15px;
+  font-size: 15px;
+  padding: 10px 0px;
+  /* Increased padding for better spacing */
+  width: 100px;
+  height: 40px;
+  text-align: center;
+  margin: 0 10px;
+  /* Adjusted margin to prevent excessive gaps */
+  cursor: pointer;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.nav-items ul button:hover {
+  /* background: rgb(0, 0, 0);
+  /* Changes from red to black */
+
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(94, 126, 234, 1) 0%,
+    rgba(147, 68, 210, 1) 100%
+  );
+  -webkit-text-fill-color: #f8f8f6;
+  cursor: pointer;
+}
+
+.body {
+  /* Adjust value as needed */
+  overflow-x: hidden;
+  /* Prevents horizontal scrolling */
+  padding: 0 20px;
+}
+/* Remove default link styles */
+/* Ensure all links inside .res-container follow this style */
+
+.filter-btn {
+  margin-top: 50px;
+  /* color: rgb(209, 10, 0); */
+  padding: 10px;
+  margin: 10px;
+  font-size: 15px;
+  padding: 10px 0px;
+  border: 2px solid transparent;
+  font-weight: bold;
+  /* Increased padding for better spacing */
+  background: rgb(2, 0, 36);
+  background: linear-gradient(
+    90deg,
+    rgba(65, 80, 109, 1) 0%,
+    rgba(90, 125, 237, 1) 100%,
+    rgba(152, 119, 227, 1) 100%
+  );
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+
+  width: 180px;
+  height: 40px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.filter-btn:hover {
+  /* background: rgb(0, 0, 0); */
+  /* Changes from red to black */
+  /* background: rgb(2, 0, 36); */
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(94, 126, 234, 1) 0%,
+    rgba(147, 68, 210, 1) 100%
+  );
+  -webkit-text-fill-color: #f8f8f6;
+  cursor: pointer;
+}
+
+.filter {
+  display: flex;
+  gap: 1px;
+  align-items: center;
+  margin-top: 0px;
+  justify-content: center;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.filter {
+  margin-bottom: 10px;
+  /* Adjusted margin to reduce gap */
+}
+
+/* @media (max-width: 1024px) {
+  .res-card {
+    width: calc(30% - 20px);
+    
+  }
+}
+
+@media (max-width: 768px) {
+  .res-card {
+    width: calc(45% - 20px);
+   
+  }
+}
+
+@media (max-width: 480px) {
+  .res-card {
+    width: 100%;
+   
+  }
+} */
+
+.shimmer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 150px;
+  margin-right: 40px;
+}
+
+.shimmer-card {
+  width: calc(22% - 20px);
+  /* Matches .res-card */
+  aspect-ratio: 1/1;
+  /* Same square shape */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  /* Same as .res-card */
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #f0f0f0;
+  background-size: 200% 100%;
+
+  margin: 10px;
+}
+
+/* aspect-ratio: 1/1; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px;
+  width: calc(22% - 20px);
+  height: 200px;
+  border-radius: 10px;
+  background-color: #f0f0f0;
+  padding: 10px;
+  animation: shimmer 1.5s infinite;
+  justify-content: space-between;
+} */
+.search {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  /* Adds space between input and button */
+  margin-top: 7px;
+}
+
+.search-box {
+  padding: 5px;
+  font-size: 15px;
+  border: 2px solid transparent;
+  background-color: rgba(224, 224, 224, 0.503);
+  border-radius: 5px;
+  width: 180px;
+  /* Adjusted width to match button */
+  outline: none;
+  height: 20px;
+  margin-top: 3px;
+}
+
+.search-box:focus {
+  border-color: black;
+}
+
+.btn {
+  font-size: 15px;
+  cursor: pointer;
+  /* Added pointer cursor on hover */
+  /* background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 0.639) 0%,
+    rgba(80, 114, 229, 1) 50%,
+    rgba(142, 0, 255, 1) 100%
+  ); */
+  /* background: rgb(2, 0, 36); */
+  background: linear-gradient(
+    90deg,
+    rgba(65, 80, 109, 1) 0%,
+    rgba(90, 125, 237, 1) 100%,
+    rgba(152, 119, 227, 1) 100%
+  );
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+
+  /* color: rgba(109, 21, 210, 0.763); */
+  font-weight: bold;
+  /* background: transparent; */
+  border: 2px solid transparent;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  height: 35px;
+}
+
+.btn:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(94, 126, 234, 1) 0%,
+    rgba(147, 68, 210, 1) 100%
+  );
+
+  -webkit-text-fill-color: #f8f8f6;
+
+  cursor: pointer;
+  background-color: black;
+  /* Change background to black */
+  /* color: #ffd700; */
+  /* Change text color to gold */
+}
+
+.categories-container {
+  margin: 20px 0;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* Distributes cards evenly */
+  gap: 10px;
+  /* Adds spacing between cards */
+  /* padding: 20px; */
+  margin-top: 5px;
+  margin-right: 10px;
+  align-items: center;
+  color: black;
+}
+
+.categories-title {
+  font-size: 35px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-family: "Arial";
+  color: black;
+}
+
+.categories {
+  width: 100%;
+  display: flex;
+  padding-top: 10px;
+  overflow-x: auto;
+  gap: 10px;
+  padding-bottom: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: black transparent;
+  justify-content: center;
+  mix-blend-mode: multiply;
+}
+
+.category-card {
+  width: calc(22% - 20px);
+  /* Adjust width to keep square shape */
+  cursor: pointer;
+  /* Added pointer cursor on hover */
+  aspect-ratio: 1/1;
+  /* Make card a perfect square */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  /* Ensures space is managed */
+  text-align: center;
+  padding: 10px;
+
+  /* border: 1px solid black; */
+  border-radius: 10px;
+  position: relative;
+}
+
+.category-card:hover {
+  cursor: pointer;
+  border: 1px solid #a7c7e7;
+  /* Apply border on hover  */
+  transform: scale(1.05);
+  /* Increase size slightly on hover */
+  z-index: 1;
+  /* Bring card to the front if overlapping */
+  box-shadow: 0 0 10px 5px rgba(167, 199, 231, 0.9);
+}
+
+.category-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.category-card p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 1024px) {
+  .shimmer-card {
+    width: calc(30% - 20px);
+    /* Adjust for tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .shimmer-card {
+    width: calc(45% - 20px);
+    /* 2 cards per row on smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .shimmer-card {
+    width: 100%;
+    /* 1 card per row on mobile */
+  }
+}
+
+/* Chatbot and General Styling */
+.body-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #ec440b;
+}
+
+.content {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.chatbot-container {
+  width: 350px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  background-color: white;
+}
+
+.chat-window {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-message {
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.chat-message.user {
+  background-color: #ff6a00;
+  color: white;
+  align-self: flex-end;
+}
+
+.chat-message.bot {
+  background-color: #e5e5e5;
+  color: black;
+  align-self: flex-start;
+}
+
+.chat-input {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+  background-color: #fff;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.chat-input button {
+  margin-left: 10px;
+  padding: 8px 12px;
+  border: none;
+  background-color: white;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.chat-input button:hover {
+  background-color: #ff6200;
+}
+
+.AppCh {
+  color: red;
+  justify-content: center;
+  align-items: center;
+}
+
+.textalign {
+  text-align: center;
+  width: 100%;
+  /* Ensure the element takes full width for centering */
+}
+
+/* login scene */
+/* CSS for Modern Animated Login Modal */
+/* General Styles */
+/* Add this to your index.css */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: flex-start; /* Moves content to the left */
+  align-items: center;
+  padding-left: 5vw; /* Adds some spacing from the left edge */
+  background-color: #f6f6f6;
+}
+
+.login-modal,
+.signup-modal {
+  position: fixed;
+  top: 52%;
+
+  left: 25%;
+  transform: translate(-50%, -50%);
+
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  /* border: 2px solid rgb(228, 221, 221); */
+  /* box-shadow: 0 0 15px rgba(255, 255, 255, 0.7); */
+  border: 2px solid rgba(138, 39, 250, 0.575);
+  z-index: 1000;
+  width: 450px;
+  height: 510px;
+  border-color: rgba(97, 61, 196, 0.473);
+  border-width: 5px;
+  border-radius: 20px;
+}
+
+.login-content,
+.signup-content {
+  position: relative;
+  text-align: center;
+}
+
+.close {
+  position: absolute;
+  top: 5px;
+  right: 15px;
+  font-size: 20px;
+  cursor: pointer;
+  color: rgb(92, 90, 90);
+}
+
+h2 {
+  /* color: rgb(25, 24, 24); */
+  margin-bottom: 15px;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(94, 126, 234, 1) 0%,
+    rgba(147, 68, 210, 1) 100%
+  );
+
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  font-family: "Dancing Script", cursive;
+  font-weight: bold;
+  font-size: 3rem;
+}
+
+.input-container {
+  position: relative;
+  width: 90%;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.floating-label {
+  background: linear-gradient(
+    90deg,
+    rgba(65, 80, 109, 1) 0%,
+    rgba(90, 125, 237, 1) 100%,
+    rgba(152, 119, 227, 1) 100%
+  );
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  font-family: "Dancing Script", cursive;
+  font-weight: bold;
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 5px;
+  /* color: rgb(8, 8, 8); */
+  /* font-size: 14px; */
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: rgba(238, 235, 235, 0.885);
+}
+
+.password-container {
+  position: relative;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  size: 50px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.login-btn,
+.signup-btn {
+  background: #28a746ac;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 96%;
+  margin-right: 3%;
+  font-size: 16px;
+  margin-top: 2vw;
+}
+
+.signup-btn {
+  background: #007bffa8;
+  margin-top: 20px;
+}
+
+.error-message {
+  color: red;
+  text-align: center;
+  margin-bottom: 10px;
+}
+/* About css */
+.About-m4u {
+  margin-top: 100px;
+  position: absolute;
+}
+.Contact-m4u {
+  margin-top: 100px;
+  position: absolute;
+}
+.Cart-m4u {
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+  align-items: center; /* Center items horizontally */
+  justify-content: center; /* Center content vertically (optional) */
+
+  text-align: center; /* Ensures text is centered */
+  background: linear-gradient(
+    90deg,
+    rgba(65, 80, 109, 1) 0%,
+    rgba(90, 125, 237, 1) 100%,
+    rgba(152, 119, 227, 1) 100%
+  );
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  font-weight: bold;
+}
+
+.Cart-m4u img {
+  margin-top: 150px;
+  width: 30%;
+  height: 80%;
+  justify-content: center;
+
+  padding: 5px;
+}
+/* About us */
+img {
+  width: 100%;
+}
+
+/* Custom arrow styles */
+/* Carousel Container */
+/* Carousel Container */
+.my-custom-carousel {
+  width: 100%; /* Full width */
+  /* height: 60vh; Adjust height */
+  margin: 0; /* Remove any margin */
+  padding: 0; /* Remove any padding */
+  overflow: hidden; /* Prevents scrollbars */
+  /* height: 1000px; */
+  /* height: 2500px; */
+}
+
+/* Ensure images fully cover without gaps */
+.my-custom-carousel .carousel .slide img {
+  width: 100%; /* Full width */
+  height: 100%; /* Maintain height */
+  object-fit: cover; /* Ensures the image covers without distortion */
+  display: block; /* Removes any extra spacing */
+}
+
+/* Fix gap on the left */
+
+/* Fix control arrows positioning */
+.carousel .control-arrow {
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  height: 8rem;
+}
+
+.carousel .control-arrow:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+.my-custom-carousel .carousel .control-next.control-arrow,
+.my-custom-carousel .carousel .control-prev.control-arrow {
+  top: 45%; /* Center arrows vertically */
+  transform: translateY(-50%);
+}
+/* Speed up slide transition */
+.carousel .slide {
+  transition: transform 0.2s ease-in-out !important;
+}
+.food img {
+  width: 50%;
+  height: auto;
+  /* object-fit: fill; */
+}
+.pizza {
+  object-fit: fill;
+  margin-top: auto;
+  height: 500px;
+  width: 100%;
+}
+/* .pizza {
+  height: 40%;
+  object-fit: contain;
+} */
+.Contact-m4u {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.306);
+  z-index: 1;
+}
+.video-bg {
+  position: absolute;
+  top: 5%;
+  right: 0;
+  width: 50%; /* Keep half the screen width */
+  height: 100vh; /* Full viewport height */
+  object-fit: cover; /* Ensures it covers the area */
+  transform: scale(1.2) translateY(-160px); /* Moves video up */
+  /* z-index: -1; */
+}
+.video-lg {
+  position: fixed;
+  top: 14%;
+  left: 20%;
+  /* right: 0; */
+  width: 100%; /* Takes half the screen width */
+  height: 90vh;
+
+  z-index: 1; /* Keeps it in the background */
+  transform: scale(1.8) translateY(-30px);
+}
+
+/* Contact Form Styling */
+.contact-form {
+  left: 2%; /* Align to the left */
+  top: 30%;
+  transform: translateY(-50%);
+  background: #ffffff;
+  /* background-color: #ee1c1c; */
+  /* background: rgba(206, 203, 203, 0); */
+  backdrop-filter: blur(10px); /* Smooth blur */
+  /* padding: 19.5px; */
+  border: 5px solid transparent;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  width: 40%;
+  height: fit-content;
+  text-align: left;
+  position: relative; /* Change from absolute */
+  margin-top: 80px; /* Adjust based on your header height */
+}
+
+.blue {
+  background: linear-gradient(
+    90deg,
+    rgba(65, 80, 109, 1) 0%,
+    rgba(90, 125, 237, 1) 100%,
+    rgba(152, 119, 227, 1) 100%
+  );
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  font-family: "Dancing Script", cursive;
+}
+/* Adjusting the position to ensure it touches but doesn’t overlap the video */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 100vh;
+  padding: 0 2%;
+  background-color: #f6f6f6;
+}
+
+/* Inputs and Labels */
+.contact-form input,
+.contact-form textarea {
+  width: 90%;
+  padding: 10px;
+  margin: 5px 0;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  background: rgba(219, 218, 218, 0.441);
+  color: #060505;
+  font-size: 1rem;
+}
+
+/* Button */
+.frmbtn {
+  font-weight: bold;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(94, 126, 234, 1) 0%,
+    rgba(147, 68, 210, 1) 100%
+  );
+
+  -webkit-text-fill-color: #f8f8f6;
+
+  cursor: pointer;
+  background-color: black;
+  /* color: rgb(8, 7, 7); */
+  border: none;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.cntct {
+  font-size: 1.5rem;
+}
+.CM {
+  font-size: 3rem;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(94, 126, 234, 1) 0%,
+    rgba(147, 68, 210, 1) 100%
+  );
+
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  text-align: center;
+  font-family: "Dancing Script", cursive;
+}
+
+.cart1 {
+  justify-content: center;
+  text-align: center;
+  font-family: "Arial", cursive;
+  font-weight: bold;
+}
+/*error handling*/
+.oops {
+  font-size: 3rem;
+  top: 50%;
+  align-items: center;
+  font-family: "Dancing Script", cursive;
+  text-align: center;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(94, 126, 234, 1) 0%,
+    rgba(147, 68, 210, 1) 100%
+  );
+
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+}
+.oops1 {
+  background: linear-gradient(
+    90deg,
+    rgba(65, 80, 109, 1) 0%,
+    rgba(90, 125, 237, 1) 100%,
+    rgba(152, 119, 227, 1) 100%
+  );
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  font-weight: bold;
+  font-style: italic;
+  text-align: center;
+}
+.os {
+  margin-top: 5%;
+  justify-content: center;
+  text-align: center;
+}
